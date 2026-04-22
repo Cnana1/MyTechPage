@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coursework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="top"></div>
+<nav>
+    <h1>Personal Portfolio</h1>
+    <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="resume.html">📄 Resume</a></li>
+        <li><a href="coursework.html">🎓 Coursework</a></li>
+        <li><a href="projects.html">💼 Projects</a></li>
+        <li><a href="contact.html">📬 Contact</a></li>
+    </ul>
+</nav>
+
+<section class="coursework-section">
+
+    <h2 class="coursework-title" style="color: white;">Coursework</h2>
+
+    <div class="coursework-container">
+
+        <!-- INPUTS MUST BE DIRECT SIBLINGS OF GRID -->
+        <input type="radio" name="course-filter" id="cw-all" checked>
+        <input type="radio" name="course-filter" id="cw-data">
+        <input type="radio" name="course-filter" id="cw-dev">
+        <input type="radio" name="course-filter" id="cw-systems">
+
+        <!-- LABELS -->
+        <div class="coursework-filters" style="text-align: center;">
+            <label for="cw-all" class="filter-btn">All</label>
+            <label for="cw-data" class="filter-btn">Data</label>
+            <label for="cw-dev" class="filter-btn">Development</label>
+            <label for="cw-systems" class="filter-btn">Systems</label>
+        </div>
+        <br>
+
+        <!-- CARDS -->
+        <div class="coursework-grid">
+
+            <div class="coursework-card cw-data">
+                <h3>📊 Data Structures</h3>
+                <p>Arrays, trees, graphs, Big-O analysis.</p>
+            </div>
+
+            <div class="coursework-card cw-dev">
+                <h3>💻 Software Development</h3>
+                <p>OOP, debugging, Git workflows, full-stack apps.</p>
+            </div>
+
+            <div class="coursework-card cw-data">
+                <h3>🗄️ Database Systems</h3>
+                <p>SQL, relational modeling, MySQL & PostgreSQL.</p>
+            </div>
+
+            <div class="coursework-card cw-dev">
+                <h3>🌐 Web Development</h3>
+                <p>HTML, CSS, JS, React, Flask, Node.js.</p>
+            </div>
+
+            <div class="coursework-card cw-systems">
+                <h3>⚙️ Systems Programming</h3>
+                <p>C/C++, OS concepts, memory management.</p>
+            </div>
+            
+              <div class="coursework-card cw-systems">
+            <h3>🖥️ Computer Organization & Programming</h3>
+            <p>Assembly-level concepts, memory hierarchy, CPU architecture, and low-level programming principles.</p>
+            </div>
+
+            <div class="coursework-card cw-data">
+                <h3>📐 Linear Algebra</h3>
+                <p>Matrices, vectors, transformations, and foundational math for machine learning and data science.</p>
+            </div>
+
+            <div class="coursework-card cw-data">
+                <h3>📊 Calculus I & II</h3>
+                <p>Limits, derivatives, integrals, and multivariable foundations for technical computing and modeling.</p>
+            </div>
+
+            <div class="coursework-card cw-dev">
+                <h3>🧠 Algorithms</h3>
+                <p>Design and analysis of algorithms including sorting, searching, recursion, dynamic programming, and graph traversal with emphasis on efficiency and Big-O complexity.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p class="social-links">
+    <a href="https://www.linkedin.com/in/caleb-wesley-nana-36961a1b3" class="social-link" target="_blank" rel="noopener noreferrer">🔗LinkedIn</a><a href="https://github.com/Cnana1" class="social-link" target="_blank" rel="noopener noreferrer">🐙GitHub</a>
+    </p>
+    <p class="back-to-top">
+    <a href="#top" class="top-link">⬆️ Back to Top</a>
+</p>
+</footer>
+
+</body>
+</html>
